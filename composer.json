@@ -1,0 +1,30 @@
+{
+    "name": "productvisualise/productvisualise-php",
+    "description": "Product Visualise server SDK for PHP: the API client and webhook signature verification.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "productvisualise",
+        "furniture",
+        "visualiser",
+        "sdk",
+        "webhooks"
+    ],
+    "homepage": "https://docs.productvisualise.com/server/sdks/",
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "guzzlehttp/guzzle": "^7.4.5",
+        "guzzlehttp/psr7": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ProductVisualise\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
